@@ -1,0 +1,3 @@
+Q1: Idempotent means that running the same operation multiple times produces the same desired state without unnecessary changes. My second playbook run proved this by showing changed=0 for all three servers in evidence/part3-run2.txt.
+Q2: The ping module requires Python on the managed servers. The Debian containers did not initially have Python installed, so the raw module was needed to install Python before ping could work.
+Q3: The Reload nginx handler did not run because the HTML template was already up to date. Since the template task reported no changes, the handler was not notified.
